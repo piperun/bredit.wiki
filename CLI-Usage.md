@@ -1,4 +1,7 @@
 # Usage
+- [Usage](#usage)
+  * [Intro](#intro)
+  * [Flags](#flags)
 ## Intro
 Using bredit is pretty straight forward, bredit's command structure is as follows:
 
