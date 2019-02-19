@@ -2,4 +2,4 @@
 
 **Go to [CLI Usage](https://github.com/piperun/bredit/wiki/CLI-Usage)**
 
-**Go to [Examples](#examples)**
+**Go to [Examples](https://github.com/piperun/bredit/wiki/examples)**
