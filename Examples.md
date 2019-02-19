@@ -3,9 +3,6 @@ Examples here are meant to showcase how to utilize bredit, the mock data of .tor
 
 - [Examples](#examples)
   * [Single file:](#single-file-)
-      - [Command:](#command-)
-      - [Before:](#before-)
-      - [Result:](#result-)
   * [Folder](#folder)
 
 ## Single file:
