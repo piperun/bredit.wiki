@@ -1,6 +1,6 @@
 **Go to [Main page](https://github.com/piperun/bredit/wiki)**
 
-**Go to [Source page](https://github.com/piperun)**
+**Go to [Source page](https://github.com/piperun/bredit)**
 
 ---
 
