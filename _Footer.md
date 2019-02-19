@@ -1,3 +1,4 @@
-**Back to [main page](https://github.com/piperun/bredit/wiki)**
+**Go to [main page](https://github.com/piperun/bredit/wiki)**
+** Go to [CLI Usage](https://github.com/piperun/bredit/wiki/CLI-Usage)**
 
-**Back to [Examples](#examples)**
+**Go to [Examples](#examples)**
